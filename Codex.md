@@ -1,6 +1,6 @@
 ## Streamable HTTP
 
-When using remote MCP in Codex, you may need to write the following configuration in `~/.codex/config.toml`:
+When using remote MCP in *Codex*, you may need to write the following configuration in `~/.codex/config.toml`:
 
 ```toml
 [features]
