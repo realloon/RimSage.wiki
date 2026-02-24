@@ -1,4 +1,5 @@
-Welcome to the RimSage wiki!
+This page guides you through integrating rimsage across different Agent clients.
 
-* [Claude Code](./Claude-Code)
-* [Gemini CLI](./Gemini-CLI)
+- [Codex](./Codex.md)
+- [Claude Code](./Claude-Code)
+- [Gemini CLI](./Gemini-CLI)
