@@ -4,7 +4,7 @@ When using remote MCP in *Codex*, you may need to write the following configurat
 
 ```toml
 [features]
-rmcp_client = true
+mcp_client = true
 ```
 
 If you are using the *Codex CLI*, you can use this command to install rimsage in your project:
