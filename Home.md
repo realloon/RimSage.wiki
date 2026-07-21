@@ -29,11 +29,11 @@ claude mcp add rimsage --transport http https://mcp.rimsage.com/mcp
 
 If you wish to install globally, you can execute the above command in `~/.claude/`.
 
-## [TRAE](./TRAE)
+## TRAE
 
 [One-click setup](trae://trae.ai-ide/mcp-import?type=http&name=rimsage&config=eyJ1cmwiOiJodHRwczovL21jcC5yaW1zYWdlLmNvbS9tY3AifQ%3D%3D)
 
-## [VS Code](./VS-Code)
+## VS Code
 
 You can use this command to install rimsage in your project:
 
